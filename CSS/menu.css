@@ -1,0 +1,47 @@
+.page-wrapper {
+    margin-left: 20px;
+}
+
+.menu-items-wrapper {
+    margin-top: -10px;
+    font-size: 30px;
+}
+
+.menu-row {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.menu-item {
+    width: 325px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.menu-item > .img-wrapper img {
+    width: 325px;
+    display: inline;
+    margin: 0 auto;
+    height: 100%;
+    width: auto;
+}
+
+.menu-item > .img-wrapper {
+    width: 325px;
+    height: 325px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+@media (max-width: 700px) {
+    .menu-row {
+        display: block;
+    }
+
+    .menu-items-wrapper {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+}
