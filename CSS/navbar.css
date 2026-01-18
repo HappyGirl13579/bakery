@@ -1,8 +1,8 @@
 .navbar-wrapper {
-    background-color: #437A48;
+    background-color: #7111a4;
     display: flex;
     justify-content: flex-start;
-    height: 115px;
+    height: 125px;
     position: fixed;
     top: 0;
     width: 100%;
@@ -28,11 +28,9 @@
 
 .navbar-wrapper > .link-wrapper > .navlink a {
     font-size: 50px;
-    color: #1E441E;
 }
 
 .navbar-wrapper > .link-wrapper > .navlink a:hover {
-    color: #132b13;
     cursor: pointer;
 }
 

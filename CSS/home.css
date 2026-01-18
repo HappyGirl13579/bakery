@@ -46,7 +46,7 @@
 .cookie-info-wrapper > .side-text {
     text-align: left;
     margin-left: -20px;
-    background-color: #5ba361;
+    background-color: #b9c5f8;
     border-radius: 12px;
     width: 240px;
     font-size: 50px;
@@ -58,7 +58,7 @@
 }
 
 .cookie-info-wrapper > .allergy-info-wrapper {
-    background-color: #5ba361;
+    background-color: #b9c5f8;
     width: 1300px;
     margin: auto;
     margin-top: 15px;
@@ -103,7 +103,7 @@
 .top-wrapper {
     display: flex;
     margin-bottom: 50px;
-    background-color: #b3dfae;
+    background-color: #b9c5f8;
 }
 
 .slideshow-wrapper {
