@@ -2,7 +2,6 @@
     display: flex;
     justify-content: flex-start;
     margin-left: 75px;
-    margin-top: 10px;
     margin-right: 175px;
     margin-bottom: 40px;
 }
@@ -12,7 +11,7 @@
 }
 
 .page-wrapper > .page-img-wrapper img {
-    height: 500px;
+    width: 500px;
 }
 
 .page-wrapper > .page-text-wrapper > .page-body-wrapper {

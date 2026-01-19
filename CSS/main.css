@@ -1,11 +1,11 @@
 body {
     background-color: #7377ce;
     margin: 0;
-    font-family: "Niconne", cursive;
+    font-family: "Open Sans", sans-serif;
 }
 
 a.button {
-    font-family: "Niconne", cursive;
+    font-family: "Limelight", sans-serif;
     transition-duration: 0.9s;
     padding: 1px 6px;
     border: 1px outset buttonborder;
@@ -23,7 +23,8 @@ a.button:hover {
 }
 
 a {
-    color: #11135a;
+    font-family: "Limelight", sans-serif;
+    color: #000;
     transition-duration: 1s;
     text-decoration: none;
 }
@@ -34,6 +35,7 @@ a.visible-link {
 }
 
 h1 {
+    font-family: "Limelight", sans-serif;
     font-size: 45px;
 }
 

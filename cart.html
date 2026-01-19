@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Cart | Bakery</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' href="CSS/main.css">
+    <link rel='stylesheet' href="CSS/navbar.css">
+    <link rel='stylesheet' href="CSS/cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar-wrapper">
+        <div class="left-items">
+            <div class="img-wrapper">
+                <img src="Images/Logo.png"/>
+            </div>
+            <div class="link-wrapper">
+                <div class="navlink">
+                    <a href="index.html">Home</a>
+                </div>
+                <div class="navlink">
+                    <a href="menu.html">Menu</a>
+                </div>
+            </div>
+        </div>
+        <a href="cart.html">
+            <div class="right-item">
+                <div class="cart-img-wrapper">
+                    <img src="Images/cart.png"/>
+                </div>
+                <p id="cart-num" class="cart-num">0</p>
+            </div>
+        </a>
+    </div>
+    <div class="page-wrapper">
+        <div class="title">
+            <h1>Cart</h1>
+        </div>
+        <div id="cart-items-wrapper" class="cart-items-wrapper">
+        </div>
+        <div id="bottom-wrapper" class="bottom-wrapper">
+        </div>
+    </div>
+    <script src="nav_cart.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

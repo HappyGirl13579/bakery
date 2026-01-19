@@ -1,37 +1,63 @@
 .navbar-wrapper {
     background-color: #7111a4;
-    display: flex;
-    justify-content: flex-start;
     height: 125px;
     position: fixed;
     top: 0;
     width: 100%;
-    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
 }
 
-.navbar-wrapper > .img-wrapper img {
+.navbar-wrapper > .left-items {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.left-items > .img-wrapper img {
     height: 110px;
     margin-left: 10px;
     margin-top: 3px;
 }
 
-.navbar-wrapper > .link-wrapper {
+.left-items > .link-wrapper {
     display: flex;
     justify-content: space-evenly;
     margin-left: 15px;
 }
 
-.navbar-wrapper > .link-wrapper > .navlink {
+.left-items > .link-wrapper > .navlink {
     margin: 25px;
     margin-top: 40px;
 }
 
-.navbar-wrapper > .link-wrapper > .navlink a {
+.left-items > .link-wrapper > .navlink a {
     font-size: 50px;
 }
 
-.navbar-wrapper > .link-wrapper > .navlink a:hover {
+.left-items > .link-wrapper > .navlink a:hover {
     cursor: pointer;
+}
+
+.right-item {
+    position: relative;
+    display: inline-block;
+    width: 125px;
+    margin-right: 20px;
+}
+
+.right-item > .cart-img-wrapper img {
+    width: 100%;
+    display: block;
+}
+
+.right-item > .cart-num {
+  position: absolute; 
+  bottom: 24px; 
+  left: 52px; 
+  padding: 5px 10px;
+  font-size: 30px;
 }
 
 @media (max-width: 700px) {
@@ -39,15 +65,15 @@
         height: 70px;
     }
 
-    .navbar-wrapper > .img-wrapper img {
+    .left-items > .img-wrapper img {
         height: 65px;
     }
 
-    .navbar-wrapper > .link-wrapper > .navlink a {
+    .left-items > .link-wrapper > .navlink a {
         font-size: 30px;
     }
 
-    .navbar-wrapper > .link-wrapper > .navlink {
+    .left-items > .link-wrapper > .navlink {
         margin: 5px;
         margin-bottom: 20px;
         margin-top: 30px;
