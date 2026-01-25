@@ -5,9 +5,9 @@ body {
 }
 
 a.button {
-    font-family: "Limelight", sans-serif;
+    font-family: "Kaushan Script", sans-serif;
     transition-duration: 0.9s;
-    padding: 1px 6px;
+    padding: 1px 8px;
     border: 1px outset buttonborder;
     border-radius: 3px;
     color: buttontext;
@@ -23,7 +23,7 @@ a.button:hover {
 }
 
 a {
-    font-family: "Limelight", sans-serif;
+    font-family: "Kaushan Script", sans-serif;
     color: #000;
     transition-duration: 1s;
     text-decoration: none;
@@ -35,7 +35,7 @@ a.visible-link {
 }
 
 h1 {
-    font-family: "Limelight", sans-serif;
+    font-family: "Kaushan Script", sans-serif;
     font-size: 45px;
 }
 

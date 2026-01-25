@@ -1,20 +1,15 @@
-const items = [
-    [0, "White Sandwich Loaf", "A sourdough bread made with just white flour."],
-    [1, "Wheat Sandwich Loaf", "A sourdough bread made with primarily wheat flour."],
-    [2, "Cinnamon Rolls (6)", "Delicious sourdough cinnamon rolls."],
-    [3, "Cinnamon Rolls (12)", "Even more delicious sourdough cinnamon rolls."]
-]
+import { products } from "./funcs.js"
 
 window.onload = function() {
     const urlParams = new URLSearchParams(window.location.search);
-    const item = urlParams.get('item');
+    const id = urlParams.get('id');
 
     const img = document.getElementById("item-img");
-    img.src = items[item][3];
+    img.src = products[id].img;
 
     const title = document.getElementById("title");
-    title.textContent = items[item][1];
+    title.textContent = products[id].title;
 
     const desc = document.getElementById("description");
-    desc.textContent = items[item][2];
+    desc.textContent = products[id].desc;
 };

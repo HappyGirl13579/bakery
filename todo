@@ -1,0 +1,10 @@
+ TODO:
+make checkout page
+    name, phone, address, comments
+    pick-up dates
+add sliced option to bread
+add delivery option at the bottom of cart
+Finish home screen
+    add menu link/showcase, specialty offer
+Figure out how to store orders
+Change add to cart button if some in cart already -- use cart page thing and make default amount last in list AKA 12 for cinnamon rolls

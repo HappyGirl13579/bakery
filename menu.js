@@ -1,9 +1,4 @@
-const products = [
-    [0, "White Sandwich Loaf", 1, 6.00, "Images/white sandwich.jpg"],
-    [1, "Wheat Sandwich Loaf", 1, 6.00, "Images/wheat sandwich.jpg"],
-    [2, "Cinnamon Rolls (6)", 6, 10.00, "Images/cinnamon rolls.jpg"],
-    [3, "Cinnamon Rolls (12)", 12, 18.00, "Images/cinnamon rolls.jpg"]
-]
+import { products, updateCart } from "./funcs.js"
 
 function addToCart(productID, amount) {
     var cart_contents_string = localStorage.getItem("cart_contents")
@@ -13,9 +8,10 @@ function addToCart(productID, amount) {
     }
 
     if (cart_contents_list[productID] != undefined) {
-        cart_contents_list[productID] += amount
+        cart_contents_list[productID][0] += amount
     } else {
-        cart_contents_list[productID] = amount
+        const options_list = new Array(products[productID].options.length).fill(False);
+        cart_contents_list[productID] = [amount, options_list]
     }
 
     localStorage.setItem("cart_contents", JSON.stringify(cart_contents_list));
@@ -40,13 +36,16 @@ for (let i = 0; i < products.length; i++) {
     div.className = "menu-item";
 
     const title = document.createElement('h1');
-    title.textContent = item[1];
+    title.textContent = item.title;
     title.className = "title";
     div.appendChild(title);
     
-    const price = document.createElement('p');
-    price.textContent = (item[2] + " for $" + item[3]);
-    price.className = "price";
+    const price = document.createElement('div');
+    for (const pricel of item.prices) {
+        let pricep = document.createElement('p');
+        pricep.textContent = pricel[0] + " for $" + pricel[1]
+        price.appendChild(pricep)
+    }
     div.appendChild(price);
 
     const btn_wrapper = document.createElement("div");
@@ -55,14 +54,14 @@ for (let i = 0; i < products.length; i++) {
     const desc_btn = document.createElement('a');
     desc_btn.textContent = "View Description";
     desc_btn.className = "button";
-    desc_btn.href = "menu-item.html?item=" + item[0];
+    desc_btn.href = "menu-item.html?id=" + item.id;
     btn_wrapper.appendChild(desc_btn);
 
     const add_btn = document.createElement('a');
     add_btn.textContent = "Add to Cart";
     add_btn.className = "button";
     add_btn.addEventListener('click', () => {
-        addToCart(item[0], item[2]);
+        addToCart(item.id, 1);
     });
     btn_wrapper.appendChild(add_btn);
 

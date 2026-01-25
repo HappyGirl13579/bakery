@@ -1,9 +1,7 @@
 .page-wrapper {
     display: flex;
     justify-content: flex-start;
-    margin-left: 75px;
-    margin-right: 175px;
-    margin-bottom: 40px;
+    margin: 25px 175px 40px 75px;
 }
 
 .page-wrapper > .page-img-wrapper {
@@ -16,10 +14,6 @@
 
 .page-wrapper > .page-text-wrapper > .page-body-wrapper {
     font-size: 30px;
-}
-
-.page-wrapper > .page-text-wrapper > .page-body-wrapper img {
-    width: 100%;
 }
 
 .back-button {
